@@ -527,3 +527,4 @@ vendor/firmware/sub_alOtp.bin
 # Z17S camera dependencies
 vendor/lib/libhal_dbg.so
 vendor/lib/libvideobokeh.so
+vendor/lib64/libNubiaImageAlgorithm.so

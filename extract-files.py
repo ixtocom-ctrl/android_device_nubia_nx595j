@@ -41,7 +41,10 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/libnubia_effect.so'
     ): blob_fixup()
         .remove_needed('libgui.so'),
-    'vendor/lib/libNubiaImageAlgorithm.so': blob_fixup()
+    (
+     'vendor/lib/libNubiaImageAlgorithm.so',
+     'vendor/lib64/libNubiaImageAlgorithm.so',
+    ): blob_fixup()
         .remove_needed('libNubiaImageAlgorithm_shim.so')
         .remove_needed('libui_shim.so')
         .remove_needed('libjnigraphics.so')
