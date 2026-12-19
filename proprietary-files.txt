@@ -1,39 +1,39 @@
 # All unpinned blobs are extracted from stock NX595J_ENCommon_V1.12
 
 # Audio ACDB
-system/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb:vendor/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb
-system/etc/acdbdata/MTP/MTP_General_cal.acdb:vendor/etc/acdbdata/MTP/MTP_General_cal.acdb
-system/etc/acdbdata/MTP/MTP_Global_cal.acdb:vendor/etc/acdbdata/MTP/MTP_Global_cal.acdb
-system/etc/acdbdata/MTP/MTP_Handset_cal.acdb:vendor/etc/acdbdata/MTP/MTP_Handset_cal.acdb
-system/etc/acdbdata/MTP/MTP_Hdmi_cal.acdb:vendor/etc/acdbdata/MTP/MTP_Hdmi_cal.acdb
-system/etc/acdbdata/MTP/MTP_Headset_cal.acdb:vendor/etc/acdbdata/MTP/MTP_Headset_cal.acdb
-system/etc/acdbdata/MTP/MTP_Speaker_cal.acdb:vendor/etc/acdbdata/MTP/MTP_Speaker_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_General_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Global_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Handset_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Hdmi_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Headset_cal.acdb
+vendor/etc/acdbdata/MTP/MTP_Speaker_cal.acdb
 
 # Audio amplifer TAS2555
-system/etc/firmware/tas2555_uCDSP.bin:vendor/firmware/tas2555_uCDSP.bin
+vendor/firmware/tas2555_uCDSP.bin
 
 # CameraHAL
-system/lib/hw/camera.msm8998.so:vendor/lib/hw/camera.msm8998.so
-system/lib/libmm-qcamera.so:vendor/lib/libmm-qcamera.so
-system/lib/libmmcamera_interface.so:vendor/lib/libmmcamera_interface.so;DISABLE_CHECKELF
-system/lib/libmmjpeg_interface.so:vendor/lib/libmmjpeg_interface.so;DISABLE_CHECKELF
+vendor/lib/hw/camera.msm8998.so
+vendor/lib/libmm-qcamera.so
+vendor/lib/libmmcamera_interface.so;DISABLE_CHECKELF
+vendor/lib/libmmjpeg_interface.so;DISABLE_CHECKELF
 system/lib/libmmlib2d_interface.so:vendor/lib/libmmlib2d_interface.so
-system/lib/libqomx_core.so:vendor/lib/libqomx_core.so
+vendor/lib/libqomx_core.so
 
 # Required by Camera HAL
-system/lib/libNubiaImageAlgorithm.so:vendor/lib/libNubiaImageAlgorithm.so
-system/lib/libalParseOTP.so:vendor/lib/libalParseOTP.so
-system/lib/libalRnB.so:vendor/lib/libalRnB.so
-system/lib/libalSDE2.so:vendor/lib/libalSDE2.so
-system/lib/libalSDK.so:vendor/lib/libalSDK.so
-system/lib/libalSPE.so:vendor/lib/libalSPE.so
-system/lib/libmmcamera_nubiacustpro.so:vendor/lib/libmmcamera_nubiacustpro.so
-system/lib/libnubia_effect.so:vendor/lib/libnubia_effect.so
-system/lib64/libalParseOTP.so:vendor/lib64/libalParseOTP.so
-system/lib64/libalRnB.so:vendor/lib64/libalRnB.so
-system/lib64/libalSDE2.so:vendor/lib64/libalSDE2.so
-system/lib64/libalSPE.so:vendor/lib64/libalSPE.so
-system/lib64/libnubia_effect.so:vendor/lib64/libnubia_effect.so
+vendor/lib/libNubiaImageAlgorithm.so
+vendor/lib/libalParseOTP.so
+vendor/lib/libalRnB.so
+vendor/lib/libalSDE2.so
+vendor/lib/libalSDK.so
+vendor/lib/libalSPE.so
+vendor/lib/libmmcamera_nubiacustpro.so
+vendor/lib/libnubia_effect.so
+vendor/lib64/libalParseOTP.so
+vendor/lib64/libalRnB.so
+vendor/lib64/libalSDE2.so
+vendor/lib64/libalSPE.so
+vendor/lib64/libnubia_effect.so
 vendor/lib/libAltek_AF.so
 vendor/lib/libHAFIAFalSDE1.so
 vendor/lib/libIAFalSDE1.so
@@ -41,23 +41,23 @@ vendor/lib/libIQ_Match_Lib.so
 vendor/lib/libalCMotion.so
 
 # Camera
-system/lib/libarcsoft_beautyshot.so:vendor/lib/libarcsoft_beautyshot.so
-system/lib/libarcsoft_beautyshot_image_algorithm.so:vendor/lib/libarcsoft_beautyshot_image_algorithm.so
-system/lib/libarcsoft_beautyshot_video_algorithm.so:vendor/lib/libarcsoft_beautyshot_video_algorithm.so
-system/lib/libarcsoft_dualcam_refocus.so:vendor/lib/libarcsoft_dualcam_refocus.so
-system/lib/libarcsoft_high_dynamic_range.so:vendor/lib/libarcsoft_high_dynamic_range.so
-system/lib/libarcsoft_night_shot.so:vendor/lib/libarcsoft_night_shot.so
-system/lib/libarcsoft_picauto.so:vendor/lib/libarcsoft_picauto.so
-system/lib/libmpbase.so:vendor/lib/libmpbase.so
-system/lib64/libAltek_Alignment.so:vendor/lib64/libAltek_Alignment.so
-system/lib64/libArcsoftAlgorithm.so:vendor/lib64/libArcsoftAlgorithm.so
-system/lib64/libDualCamera_Calibration.so:vendor/lib64/libDualCamera_Calibration.so
-system/lib64/libarcsoft_beautyshot.so:vendor/lib64/libarcsoft_beautyshot.so
-system/lib64/libarcsoft_beautyshot_image_algorithm.so:vendor/lib64/libarcsoft_beautyshot_image_algorithm.so
-system/lib64/libarcsoft_beautyshot_video_algorithm.so:vendor/lib64/libarcsoft_beautyshot_video_algorithm.so
-system/lib64/libarcsoft_dualcam_refocus.so:vendor/lib64/libarcsoft_dualcam_refocus.so
-system/lib64/libarcsoft_night_shot.so:vendor/lib64/libarcsoft_night_shot.so
-system/lib64/libmpbase.so:vendor/lib64/libmpbase.so
+vendor/lib/libarcsoft_beautyshot.so
+vendor/lib/libarcsoft_beautyshot_image_algorithm.so
+vendor/lib/libarcsoft_beautyshot_video_algorithm.so
+vendor/lib/libarcsoft_dualcam_refocus.so
+vendor/lib/libarcsoft_high_dynamic_range.so
+vendor/lib/libarcsoft_night_shot.so
+vendor/lib/libarcsoft_picauto.so
+vendor/lib/libmpbase.so
+vendor/lib64/libAltek_Alignment.so
+vendor/lib64/libArcsoftAlgorithm.so
+vendor/lib64/libDualCamera_Calibration.so
+vendor/lib64/libarcsoft_beautyshot.so
+vendor/lib64/libarcsoft_beautyshot_image_algorithm.so
+vendor/lib64/libarcsoft_beautyshot_video_algorithm.so
+vendor/lib64/libarcsoft_dualcam_refocus.so
+vendor/lib64/libarcsoft_night_shot.so
+vendor/lib64/libmpbase.so
 vendor/lib/libflash_pmic.so
 vendor/lib/libjpegdhw.so
 vendor/lib/libjpegdmahw.so
@@ -128,9 +128,9 @@ vendor/lib/libactuator_ak7371.so
 vendor/lib/libactuator_ak7371_aux.so
 
 # Camera configs
-system/etc/camera/camera_config.xml:vendor/etc/camera/camera_config.xml
-system/etc/camera/imx318_chromatix.xml:vendor/etc/camera/imx318_chromatix.xml
-system/etc/camera/imx362_chromatix.xml:vendor/etc/camera/imx362_chromatix.xml
+vendor/etc/camera/camera_config.xml
+vendor/etc/camera/imx318_chromatix.xml
+vendor/etc/camera/imx362_chromatix.xml
 
 # Camera chromatix
 vendor/lib/libchromatix_imx318_1080p_preview_3a.so
@@ -270,21 +270,21 @@ vendor/lib/libmmcamera_imx318_eeprom.so
 vendor/lib/libmmcamera_imx362_eeprom.so
 
 # Camera firmware
-system/etc/firmware/cpp_firmware_v1_10_0.fw:vendor/firmware/cpp_firmware_v1_10_0.fw
-system/etc/firmware/cpp_firmware_v1_12_0.fw:vendor/firmware/cpp_firmware_v1_12_0.fw
-system/etc/firmware/cpp_firmware_v1_1_1.fw:vendor/firmware/cpp_firmware_v1_1_1.fw
-system/etc/firmware/cpp_firmware_v1_1_6.fw:vendor/firmware/cpp_firmware_v1_1_6.fw
-system/etc/firmware/cpp_firmware_v1_2_0.fw:vendor/firmware/cpp_firmware_v1_2_0.fw
-system/etc/firmware/cpp_firmware_v1_4_0.fw:vendor/firmware/cpp_firmware_v1_4_0.fw
-system/etc/firmware/cpp_firmware_v1_5_0.fw:vendor/firmware/cpp_firmware_v1_5_0.fw
-system/etc/firmware/cpp_firmware_v1_5_2.fw:vendor/firmware/cpp_firmware_v1_5_2.fw
-system/etc/firmware/cpp_firmware_v1_6_0.fw:vendor/firmware/cpp_firmware_v1_6_0.fw
-system/etc/firmware/cpp_firmware_v1_8_0.fw:vendor/firmware/cpp_firmware_v1_8_0.fw
+vendor/firmware/cpp_firmware_v1_10_0.fw
+vendor/firmware/cpp_firmware_v1_12_0.fw
+vendor/firmware/cpp_firmware_v1_1_1.fw
+vendor/firmware/cpp_firmware_v1_1_6.fw
+vendor/firmware/cpp_firmware_v1_2_0.fw
+vendor/firmware/cpp_firmware_v1_4_0.fw
+vendor/firmware/cpp_firmware_v1_5_0.fw
+vendor/firmware/cpp_firmware_v1_5_2.fw
+vendor/firmware/cpp_firmware_v1_6_0.fw
+vendor/firmware/cpp_firmware_v1_8_0.fw
 
 # Camera nubia firmware
-system/etc/firmware/SCTable.asb:vendor/etc/firmware/SCTable.asb
-system/etc/firmware/TBM_D2.bin:vendor/etc/firmware/TBM_D2.bin
-system/etc/firmware/miniBoot.bin:vendor/etc/firmware/miniBoot.bin
+vendor/etc/firmware/SCTable.asb
+vendor/etc/firmware/TBM_D2.bin
+vendor/etc/firmware/miniBoot.bin
 
 # Camera sensors
 vendor/lib/libmmcamera_imx318.so
@@ -344,7 +344,7 @@ vendor/lib64/hw/keystore.msm8998.so
 
 # NFC firmware
 system/lib64/hw/nfc_nci.bcm2079x.default.so:vendor/lib64/hw/nfc_nci.msm8998.so
-system/etc/libnfc-brcm-20797b00.conf:vendor/etc/libnfc-brcm-20797b00.conf
+vendor/etc/libnfc-brcm-20797b00.conf
 vendor/firmware/BCM20797A1_001.002.015.2562.0011_Generic_I2C_NCD_Unsigned_configdata.ncd
 vendor/firmware/BCM20797B0_002.001.043.2562.0007_Generic_I2C_NCD_Unsigned_BCM20797B0_002.001.043.2562.0007_I2C_configdata.ncd
 vendor/firmware/BCM20797B0_002.001.043.2562.0010_Generic_I2C_NCD_Unsigned_BCM20797B0_002.001.043.2562.0010_I2C_configdata.ncd
@@ -354,17 +354,17 @@ vendor/firmware/Generic_unsigned_1021_1.ncd
 vendor/firmware/Generic_unsigned_706.ncd
 
 # Thermal nubia config
-system/etc/.tp/.thermal-mode-00-01.conf:vendor/etc/.tp/.thermal-mode-00-01.conf
-system/etc/.tp/.thermal-mode-00-02.conf:vendor/etc/.tp/.thermal-mode-00-02.conf
-system/etc/.tp/.thermal-mode-00-03.conf:vendor/etc/.tp/.thermal-mode-00-03.conf
-system/etc/.tp/.thermal-mode-00-04.conf:vendor/etc/.tp/.thermal-mode-00-04.conf
-system/etc/.tp/.thermal-mode-01-01.conf:vendor/etc/.tp/.thermal-mode-01-01.conf
-system/etc/.tp/.thermal-mode-01-02.conf:vendor/etc/.tp/.thermal-mode-01-02.conf
-system/etc/.tp/.thermal-mode-01-03.conf:vendor/etc/.tp/.thermal-mode-01-03.conf
-system/etc/.tp/.thermal-mode-01-04.conf:vendor/etc/.tp/.thermal-mode-01-04.conf
+vendor/etc/.tp/.thermal-mode-00-01.conf
+vendor/etc/.tp/.thermal-mode-00-02.conf
+vendor/etc/.tp/.thermal-mode-00-03.conf
+vendor/etc/.tp/.thermal-mode-00-04.conf
+vendor/etc/.tp/.thermal-mode-01-01.conf
+vendor/etc/.tp/.thermal-mode-01-02.conf
+vendor/etc/.tp/.thermal-mode-01-03.conf
+vendor/etc/.tp/.thermal-mode-01-04.conf
 
 # TP firmware
-system/etc/firmware/nubia_tp_jdi_fw.img:vendor/firmware/nubia_tp_jdi_fw.img
+vendor/firmware/nubia_tp_jdi_fw.img
 
 # Misc
 vendor/firmware/Generic_unsigned.ncd
@@ -377,35 +377,23 @@ vendor/firmware/Generic_unsigned_SY.ncd
 vendor/firmware/Generic_unsigned_fix_p2p_stuck.ncd
 
 # Z17S Camera xml
-system/etc/camera/csidtg_camera.xml:vendor/etc/camera/csidtg_camera.xml
-system/etc/camera/csidtg_chromatix.xml:vendor/etc/camera/csidtg_chromatix.xml
-system/etc/camera/imx318_arcsoft_chromatix.xml:vendor/etc/camera/imx318_arcsoft_chromatix.xml
-system/etc/camera/imx362_arcsoft_chromatix.xml:vendor/etc/camera/imx362_arcsoft_chromatix.xml
-system/etc/camera/imx362_chromatix_bear.xml:vendor/etc/camera/imx362_chromatix_bear.xml
-system/etc/camera/imx362_gt24c64a_chromatix.xml:vendor/etc/camera/imx362_gt24c64a_chromatix.xml
-system/etc/camera/ov5675_aux_chromatix.xml:vendor/etc/camera/ov5675_aux_chromatix.xml
-system/etc/camera/ov5675_chromatix.xml:vendor/etc/camera/ov5675_chromatix.xml
+vendor/etc/camera/csidtg_camera.xml
+vendor/etc/camera/csidtg_chromatix.xml
+vendor/etc/camera/imx318_arcsoft_chromatix.xml
+vendor/etc/camera/imx362_arcsoft_chromatix.xml
+vendor/etc/camera/imx362_chromatix_bear.xml
+vendor/etc/camera/imx362_gt24c64a_chromatix.xml
+vendor/etc/camera/ov5675_aux_chromatix.xml
+vendor/etc/camera/ov5675_chromatix.xml
 
 # Z17S Camera HAL(- can be replaced by oss)
-system/lib/libPrettyWaterMark.so:vendor/lib/libPrettyWaterMark.so
-system/lib/libalDU_Utility.so:vendor/lib/libalDU_Utility.so
-system/lib/libalRnBLV.so:vendor/lib/libalRnBLV.so
-system/lib64/libAlgorithm.so:vendor/lib64/libAlgorithm.so
-system/lib64/libBigAperture.so:vendor/lib64/libBigAperture.so
-system/lib64/libBuffer.so:vendor/lib64/libBuffer.so
-system/lib64/libIndependenceUtil.so:vendor/lib64/libIndependenceUtil.so
-system/lib64/libPrettyWaterMark.so:vendor/lib64/libPrettyWaterMark.so
-system/lib64/libbuffer_manager.so:vendor/lib64/libbuffer_manager.so
-system/lib64/libdngcreator.so:vendor/lib64/libdngcreator.so
-system/lib64/libhistutil.so:vendor/lib64/libhistutil.so
-system/lib64/libmorpho_panorama_gp.so:vendor/lib64/libmorpho_panorama_gp.so
-system/lib64/libmulti_exposure.so:vendor/lib64/libmulti_exposure.so
-system/lib64/libnubia_clone.so:vendor/lib64/libnubia_clone.so
-system/lib64/libnubia_delay_recorder.so:vendor/lib64/libnubia_delay_recorder.so
-system/lib64/libnubia_trajectory.so:vendor/lib64/libnubia_trajectory.so
-system/lib64/libnubiajpeg.so:vendor/lib64/libnubiajpeg.so
-system/lib64/libpanoramahelper.so:vendor/lib64/libpanoramahelper.so
-system/lib64/libproductinfo.so:vendor/lib64/libproductinfo.so
+vendor/lib/libalDU_Utility.so
+vendor/lib/libalRnBLV.so
+vendor/lib64/libAlgorithm.so
+vendor/lib64/libIndependenceUtil.so
+vendor/lib64/libnubiajpeg.so
+vendor/lib64/libpanoramahelper.so
+vendor/lib64/libproductinfo.so
 vendor/lib/libchromaflash.so
 vendor/lib/libdualcameraddm.so
 vendor/lib/libois_lc898122.so
@@ -413,17 +401,13 @@ vendor/lib/liboptizoom.so
 vendor/lib/libseemore.so
 vendor/lib/libtrueportrait.so
 vendor/lib/libts_detected_face_hal.so
-vendor/lib/libts_detected_face_jni.so
 vendor/lib/libts_face_beautify_hal.so
-vendor/lib/libts_face_beautify_jni.so
 vendor/lib/libubifocus.so
 vendor/lib64/libdualcameraddm.so
 vendor/lib64/liboptizoom.so
 vendor/lib64/libseemore.so
 vendor/lib64/libts_detected_face_hal.so
-vendor/lib64/libts_detected_face_jni.so
 vendor/lib64/libts_face_beautify_hal.so
-vendor/lib64/libts_face_beautify_jni.so
 vendor/lib64/libubifocus.so
 
 # Z17S Camera chromatix
@@ -518,7 +502,6 @@ vendor/lib/libmmcamera_imx318_arcsoft_eeprom.so
 vendor/lib/libmmcamera_imx362_arcsoft.so
 vendor/lib/libmmcamera_imx362_arcsoft_eeprom.so
 vendor/lib/libmmcamera_imx362_gt24c64a.so
-vendor/lib/libmmcamera_llvd.so
 vendor/lib/libmmcamera_optizoom_lib.so
 vendor/lib/libmmcamera_ov5675_aux.so
 vendor/lib/libmmcamera_ov5675_aux_eeprom.so
@@ -536,8 +519,11 @@ system/lib64/libgf_ca.so:vendor/lib64/libgf_ca.so
 system/lib64/libgf_hal.so:vendor/lib64/libgf_hal.so
 
 # Z17S Other firmware
-system/etc/firmware/leia_pfp_470.fw:vendor/firmware/leia_pfp_470.fw
-system/etc/firmware/leia_pm4_470.fw:vendor/firmware/leia_pm4_470.fw
-system/etc/firmware/main_alOtp.bin:vendor/firmware/main_alOtp.bin
-system/etc/firmware/sub_alOtp.bin:vendor/firmware/sub_alOtp.bin
+vendor/firmware/leia_pfp_470.fw
+vendor/firmware/leia_pm4_470.fw
+vendor/firmware/main_alOtp.bin
+vendor/firmware/sub_alOtp.bin
 
+# Z17S camera dependencies
+vendor/lib/libhal_dbg.so
+vendor/lib/libvideobokeh.so

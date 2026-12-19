@@ -42,6 +42,8 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .remove_needed('libgui.so'),
     'vendor/lib/libNubiaImageAlgorithm.so': blob_fixup()
+        .remove_needed('libNubiaImageAlgorithm_shim.so')
+        .remove_needed('libui_shim.so')
         .remove_needed('libjnigraphics.so')
         .remove_needed('libnativehelper.so')
         .add_needed('libui_shim.so')
@@ -78,6 +80,27 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/libarcsoft_beautyshot_video_algorithm.so',
      'vendor/lib64/libarcsoft_dualcam_refocus.so',
      'vendor/lib64/libarcsoft_night_shot.so',
+     'vendor/lib/libvideobokeh.so',
+     'vendor/lib/libdualcameraddm.so',
+     'vendor/lib64/libdualcameraddm.so',
+     'vendor/lib/libmpbase.so',
+     'vendor/lib64/libmpbase.so',
+     'vendor/lib/liboptizoom.so',
+     'vendor/lib64/liboptizoom.so',
+     'vendor/lib/libseemore.so',
+     'vendor/lib64/libseemore.so',
+     'vendor/lib/libts_detected_face_hal.so',
+     'vendor/lib64/libts_detected_face_hal.so',
+     'vendor/lib/libts_face_beautify_hal.so',
+     'vendor/lib64/libts_face_beautify_hal.so',
+     'vendor/lib/libubifocus.so',
+     'vendor/lib64/libubifocus.so',
+     'vendor/lib/libalDU_Utility.so',
+     'vendor/lib/libalRnBLV.so',
+     'vendor/lib/libarcsoft_high_dynamic_range.so',
+     'vendor/lib/libchromaflash.so',
+     'vendor/lib/libmmcamera_hdr_gb_lib.so',
+     'vendor/lib/libtrueportrait.so',
     ): blob_fixup()
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     'vendor/lib/libmmcamera_faceproc.so': blob_fixup()
@@ -90,7 +113,10 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .add_needed('liblog.so'),
     'vendor/lib/libmmcamera_ppeiscore.so': blob_fixup()
+        .replace_needed('libfui.so', 'libgui.so')
         .add_needed('libGLESv2_adreno.so'),
+    'vendor/lib/libmmcamera_bokeh.so': blob_fixup()
+        .replace_needed('libfui.so', 'libgui.so'),
     'vendor/lib64/hw/nfc_nci.msm8998.so': blob_fixup()
         .binary_regex_replace(b'nfc_nci.bcm2079x', b'nfc_nci\x00bcm2079x'),
 }  # fmt: skip
